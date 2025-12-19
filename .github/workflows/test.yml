@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        job-number: [0,1,2,3,4,5]
+        job-number: [0, 1, 2, 3, 4, 5]
 
     steps:
       - uses: actions/checkout@v4
